@@ -1,0 +1,8 @@
+Video URL:
+https://rajivgandi72.github.io/player/?list=https://raw.githubusercontent.com/rajivgandi72/f217d8fad064e820/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://rajivgandi72.github.io/player/?list=https://raw.githubusercontent.com/rajivgandi72/f217d8fad064e820/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English [SDH]): https://user-images.lasyhost.tech/subtitles/c82cf7eea038ae773e0e8d53a5e8a14f.ass
